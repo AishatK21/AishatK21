@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Aishat (Aisha) Kolawole!
 
-I'm a Computer Information Systems student transferring to Notre Dame of Maryland University (Spring 2027) and a Break Through Tech AI Fellow interested in **Artificial Intelligence, Machine Learning, and security-focused technology**. I'm passionate about using technology to solve real-world problems, building accessible tools, and creating learning experiences that help others understand and engage with complex systems.
+I'm a Computer Information Systems student at Notre Dame of Maryland University. I am also a Break Through Tech AI Fellow interested in **Artificial Intelligence, Machine Learning, and security-focused technology**. I'm passionate about using technology to solve real-world problems, building accessible tools, and creating learning experiences that help others understand and engage with complex systems.
 
 I'm a former Undergraduate Researcher at the **Texas Advanced Computing Center (TACC)**, where I contributed to research software and containerized a Python interface for scientific workflows. In Fall 2026, I developed my applied AI and machine learning experience through Break Through Tech's AI Studio, collaborating with peers on an industry-sponsored contract review challenge with Accenture.
 
