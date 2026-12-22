@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Aishat (Aisha) Kolawole!
 
-I'm a Computer Science student and Break Through Tech AI Fellow interested in **Artificial Intelligence, Machine Learning, and security-focused technology**. I'm passionate about using technology to solve real-world problems, building accessible tools, and creating learning experiences that help others understand and engage with complex systems.
+I'm a Computer Information Systems student transferring to Notre Dame of Maryland University (Spring 2027) and a Break Through Tech AI Fellow interested in **Artificial Intelligence, Machine Learning, and security-focused technology**. I'm passionate about using technology to solve real-world problems, building accessible tools, and creating learning experiences that help others understand and engage with complex systems.
 
-I'm a former Undergraduate Researcher at the **Texas Advanced Computing Center (TACC)**, where I contributed to research software and containerized a Python interface for scientific workflows. Currently, I'm developing my applied AI and machine learning experience through Break Through Tech's AI Studio, collaborating on an industry-sponsored contract review challenge with Accenture.
+I'm a former Undergraduate Researcher at the **Texas Advanced Computing Center (TACC)**, where I contributed to research software and containerized a Python interface for scientific workflows. In Fall 2026, I developed my applied AI and machine learning experience through Break Through Tech's AI Studio, collaborating with peers on an industry-sponsored contract review challenge with Accenture.
 
 ---
 
@@ -23,7 +23,7 @@ I'm a former Undergraduate Researcher at the **Texas Advanced Computing Center (
 
 **Break Through Tech AI Fellowship | Cornell Tech**
 
-Collaborating with a five-person team on an applied AI and Natural Language Processing (NLP) project exploring how machine learning can support commercial contract review through automated clause identification and classification.
+Collaborated with a five-person team on an applied AI and Natural Language Processing (NLP) project exploring how machine learning can support commercial contract review through automated clause identification and classification.
 
 **My Contributions:**
 - Conducted exploratory data analysis (EDA) to examine dataset structure, category distributions, and annotation patterns.
@@ -48,7 +48,7 @@ An educational application that introduces middle school students to artificial 
 ### 3. pyLBPM | Research Software for Porous Media
 Contributed to a Python interface for scientific workflows involving lattice-Boltzmann modeling and porous media research at the Texas Advanced Computing Center (TACC).
 
-- Work: Developed and containerized the Python interface; improved deployment workflows
+- Work: Translated LBPM tutorials into pyLBPM, containerized it with Docker, and documented it with Sphinx
 - Tech: `Python`, `Docker`, `Linux`, Command-Line Tools
 - [View Project Repository](https://github.com/digital-porous-media/pyLBPM)
 
@@ -61,11 +61,20 @@ Contributed to a Python interface for scientific workflows involving lattice-Bol
 - Data science workflows and reproducible machine learning
 - Security-aware software development
 - Collaborative software development and version control
+- Upcoming: LLM red teaming project, Spring 2027 Break Through Tech AI Studio
 
 ---
 
 ## 🎓 Leadership & Involvement
-- **Break Through Tech AI Fellow** — Participating in an applied AI fellowship focused on machine learning, technical collaboration, and industry-sponsored projects.
+- **Break Through Tech AI Fellow** — Actively participating in an applied AI fellowship focused on machine learning, technical collaboration, and industry-sponsored projects.
+
+---
+
+## 🎓 Education & Certifications
+
+* Notre Dame of Maryland University: B.A. in Computer Information Systems, starting Spring 2027
+* The University of Texas at San Antonio: Computer Science coursework/research
+* Cornell University: Online Certificate in Machine Learning Foundations (August 2026)
 
 ---
 
